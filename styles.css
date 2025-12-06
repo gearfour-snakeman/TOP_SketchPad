@@ -1,0 +1,19 @@
+
+.container {
+    border:1px solid black;
+    background-color: honeydew;
+    margin: 52px auto;
+
+    
+    width: 600px;
+    height: 600px;
+    
+
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.trail {
+    background-color: rgb(53, 182, 221);
+}
