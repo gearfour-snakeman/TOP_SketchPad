@@ -1,12 +1,16 @@
 
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 .container {
     border:1px solid black;
     background-color: honeydew;
-    margin: 52px auto;
 
     
-    width: 600px;
-    height: 600px;
+    width: 500px;
+    height: 500px;
     
 
     display: flex;
@@ -17,3 +21,12 @@
 .trail {
     background-color: rgb(53, 182, 221);
 }
+
+#resetButton {
+    margin: 36px;
+}
+
+#rainbowButton {
+    margin-top: 36px;
+}
+
